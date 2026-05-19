@@ -1,0 +1,27 @@
+/* ========================================
+   theme.css — 7 色天光系统 · 深夜默认
+   ======================================== */
+
+:root {
+  /* ---- Layout ---- */
+  --max-width: 1200px;
+
+  /* ---- 22:00 深夜（默认）---- */
+  --bg: #0F1117;
+  --text: #D0D5E0;
+  --text-secondary: #606880;
+  --accent: #4A5068;
+  --sundial: #6A7890;
+  --border-color: #2F3140;
+  --card-bg: #1A1C24;
+}
+
+body {
+  transition: background-color 0.8s ease, color 0.8s ease;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  body {
+    transition-duration: 0.1s;
+  }
+}

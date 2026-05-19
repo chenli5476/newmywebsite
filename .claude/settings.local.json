@@ -1,0 +1,22 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(python3 -m http.server 8000)",
+      "Bash(curl -s http://localhost:8000/)",
+      "Bash(curl.exe -s http://localhost:8000/)",
+      "Bash(python3 -c \"import urllib.request; print\\(urllib.request.urlopen\\('http://localhost:8000/'\\).read\\(\\).decode\\(\\)[:500]\\)\")",
+      "Bash(python *)",
+      "Bash(echo \"server pid: $!\")",
+      "Bash(curl -s -o /dev/null -w \"%{http_code}\" http://localhost:8000/js/theme.js)",
+      "Bash(curl -s -o /dev/null -w \"%{http_code}\" http://localhost:8000/js/sundial.js)",
+      "Bash(curl -s -o /dev/null -w \"%{http_code}\" http://localhost:8000/css/theme.css)",
+      "Bash(curl -s -o /dev/null -w \"%{http_code}\" http://localhost:8000/css/style.css)",
+      "Bash(node -e \"try { require\\('./js/theme.js'\\); console.log\\('theme.js syntax OK'\\); } catch\\(e\\) { console.error\\('theme.js ERROR:', e.message\\); }\")",
+      "Bash(node -e \"try { require\\('./js/sundial.js'\\); console.log\\('sundial.js syntax OK'\\); } catch\\(e\\) { console.error\\('sundial.js ERROR:', e.message\\); }\")",
+      "Bash(node -e ' *)",
+      "Bash(curl -s -I http://localhost:8000/css/theme.css)",
+      "Bash(curl -s http://localhost:8000/css/theme.css)",
+      "Bash(curl -s http://localhost:8000/css/style.css)"
+    ]
+  }
+}
